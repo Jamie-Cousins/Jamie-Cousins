@@ -1,16 +1,21 @@
-## Hi there 👋
+# 💫 About Me:
+ Hi, I’m Jamie Cousins 👋<br><br>Data & Analytics Professional at Openreach | Power BI | SQL | Python | Aspiring Analytics / Data Engineer<br><br>I’m a data and analytics professional based in Wales, currently working within Openreach on programme performance, operational reporting, and insight generation across large-scale telecommunications delivery programmes.<br><br>My day-to-day work focuses on turning complex operational data into clear, decision-ready insights that help delivery teams improve performance, reduce financial risk, and make better strategic decisions. I’m now expanding my technical toolkit with SQL, Python, data engineering concepts, and analytics automation, with the goal of moving deeper into analytics engineering / data engineering.<br><br> What I’m Working On<br><br> Building Power BI dashboards for operational and programme performance reporting<br> Improving data quality and reporting automation<br> Learning SQL for querying, transformation, and data modelling<br> Developing Python skills for analytics workflows and automation<br> Exploring modern analytics tools and engineering practices<br><br> Current Focus<br><br>I’m particularly interested in the space between business intelligence and data engineering — where reliable pipelines, well-structured datasets, and meaningful visualisation come together to support operational delivery.<br><br> Technologies & Tools<br><br> Power BI<br> Microsoft Excel (Advanced)<br> SQL (T-SQL / PostgreSQL learning)<br> Python (Pandas, automation, data analysis)<br> Git & GitHub<br> Power Query<br> DAX<br> Microsoft 365<br><br> Featured Project Areas<br><br>This GitHub is where I’m documenting my transition from reporting and programme analytics into more technical data work.<br><br> Power BI & Reporting<br><br> Operational KPI dashboards<br> Programme performance scorecards<br> Executive reporting templates<br> DAX and Power Query experiments<br><br> SQL & Data Engineering<br><br> Query optimisation exercises<br> Data transformation projects<br> ETL workflow prototypes<br> Dimensional modelling practice<br><br> Python Analytics<br><br> CSV and Excel automation<br> Pandas-based data cleaning<br> Reporting automation scripts<br> Exploratory data analysis notebooks<br><br> Career Direction<br><br>My goal is to combine my telecommunications programme knowledge with stronger technical capabilities in SQL, Python, cloud data platforms, and analytics engineering.<br><br>I’m especially interested in opportunities involving:<br><br> Analytics Engineering<br> Data Engineering<br> Business Intelligence Development<br> Reporting Automation<br> Operational Data Platforms<br> Performance & Insights Engineering<br><br><br><br>Let’s Connect:<br><br>LinkedIn: https://uk.linkedin.com/in/jamie-cousins-wales<br><br><br>I enjoy building data solutions that make operational performance easier to understand, easier to measure, and easier to improve.<br>
 
-<!--
-**Jamie-Cousins/Jamie-Cousins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Jamie-Cousins-Wales) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Jamie-Cousins&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Jamie-Cousins&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jamie-Cousins&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+[![](https://komarev.com/ghpvc/?username=Jamie-Cousins&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
